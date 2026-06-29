@@ -1,0 +1,131 @@
+.App {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  color: #333;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+h1 {
+  text-align: center;
+}
+
+.search-form {
+  background: #f4f4f4;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.input-group label {
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.input-group input {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  height: 38px;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+button:disabled {
+  background-color: #ccc;
+}
+
+.range-selector {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.range-selector button {
+  border-radius: 0;
+  border: 1px solid #007bff;
+  background-color: white;
+  color: #007bff;
+  transition: all 0.2s;
+}
+
+.range-selector button:first-child {
+  border-top-left-radius: 4px;
+  border-bottom-left-radius: 4px;
+}
+
+.range-selector button:last-child {
+  border-top-right-radius: 4px;
+  border-bottom-right-radius: 4px;
+}
+
+.range-selector button:not(:last-child) {
+  border-right: none;
+}
+
+.range-selector button:hover {
+  background-color: #e7f1ff;
+}
+
+.range-selector button.active {
+  background-color: #007bff;
+  color: white;
+}
+
+.error {
+  color: red;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.results {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.rates-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.rates-table th, .rates-table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: left;
+}
+
+.rates-table th {
+  background-color: #f8f9fa;
+}
+
+.rates-table tr:nth-child(even) {
+  background-color: #f2f2f2;
+}
+
+.rates-table tr:hover {
+  background-color: #ddd;
+}
+
